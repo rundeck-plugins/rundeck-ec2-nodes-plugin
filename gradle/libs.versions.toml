@@ -1,7 +1,7 @@
 [versions]
-axionRelease = "1.21.4"
-awsSdk = "2.57.11"
-byteBuddy = "1.18.14"
+axionRelease = "1.21.5"
+awsSdk = "2.60.4"
+byteBuddy = "1.18.17-jdk5"
 commonsBeanutils = "1.11.0"
 groovy = "4.0.33"
 jacksonDatabind = "2.23.0"
@@ -10,7 +10,7 @@ rundeckCore = "7.0.0-alpha1-20261211"
 slf4j = "2.0.20"
 spock = "2.4-groovy-4.0"
 # Security overrides for transitive dependencies
-commonsLang3 = "3.21.0"
+commonsLang3 = "3.22.0"
 
 [libraries]
 slf4jApi = { group = "org.slf4j", name = "slf4j-api", version.ref = "slf4j" }
